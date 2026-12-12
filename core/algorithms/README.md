@@ -13,6 +13,7 @@ Los módulos de esta fase trabajan sobre `seq[int]`, que en Nim **es mutable**, 
 | [`naive_sort/`](naive_sort/) | [05_Naive_Sort](https://yorche3.github.io/programming_languages/core/algorithms/05_Naive_Sort/) | `nimble test` + unittest | 3 | ✅ |
 | [`data_structures_basics/`](data_structures_basics/) | [06_Data_Structures_Basics](https://yorche3.github.io/programming_languages/core/algorithms/06_Data_Structures_Basics/) | `nimble test` + unittest | 4 | ✅ |
 | [`data_structures_advanced/`](data_structures_advanced/) | [07_Data_Structures_Advanced](https://yorche3.github.io/programming_languages/core/algorithms/07_Data_Structures_Advanced/) | `nimble test` + unittest | 23 | ✅ |
+| [`efficient_sort/`](efficient_sort/) | [08_Efficient_Sort](https://yorche3.github.io/programming_languages/core/algorithms/08_Efficient_Sort/) | `nimble test` + unittest | 56 | ✅ |
 
 ---
 
@@ -38,14 +39,23 @@ algorithms/
 │   │   ├── config.nims
 │   │   └── data_structures_basics_tests.nim
 │   └── README.md
-└── data_structures_advanced/      # 07_Data_Structures_Advanced
-    ├── data_structures_advanced.nimble
+├── data_structures_advanced/      # 07_Data_Structures_Advanced
+│   ├── data_structures_advanced.nimble
+│   ├── .gitignore
+│   ├── src/
+│   │   └── data_structures_advanced.nim
+│   ├── tests/
+│   │   ├── config.nims
+│   │   └── data_structures_advanced_tests.nim
+│   └── README.md
+└── efficient_sort/                # 08_Efficient_Sort
+    ├── efficient_sort.nimble
     ├── .gitignore
     ├── src/
-    │   └── data_structures_advanced.nim
+    │   └── efficient_sort.nim     # quickSort, mergeSort, heapSort, redBlackTreeSort
     ├── tests/
     │   ├── config.nims
-    │   └── data_structures_advanced_tests.nim
+    │   └── efficient_sort_tests.nim   # 6 suites, 56 tests
     └── README.md
 ```
 
@@ -87,6 +97,10 @@ nimble test
 
 # Data Structures Advanced Tests
 cd data_structures_advanced
+nimble test
+
+# Efficient Sort Tests
+cd efficient_sort
 nimble test
 ```
 
