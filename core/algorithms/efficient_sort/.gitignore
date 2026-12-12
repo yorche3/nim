@@ -1,0 +1,5 @@
+# Test binaries
+tests/efficient_sort_tests
+
+# Compiled module binary
+src/efficient_sort.out
